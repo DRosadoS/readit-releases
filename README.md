@@ -7,7 +7,6 @@
 **A beautiful, free and open-source e-book reader for Windows.**
 
 [![Latest release](https://img.shields.io/github/v/release/DRosadoS/readit-releases?style=flat-square&color=7c3aed&label=release)](https://github.com/DRosadoS/readit-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/DRosadoS/readit-releases/total?style=flat-square&color=a78bfa)](https://github.com/DRosadoS/readit-releases/releases)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-7c3aed?style=flat-square)](https://github.com/DRosadoS/readit/blob/main/LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square)](https://github.com/DRosadoS/readit-releases/releases/latest)
 [![Source code](https://img.shields.io/badge/source-DRosadoS%2Freadit-181717?style=flat-square&logo=github)](https://github.com/DRosadoS/readit)
